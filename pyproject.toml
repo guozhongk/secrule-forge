@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "secrule-forge"
+version = "0.1.0"
+description = "Web Studio & CLI for generating, linting, and AI-refining ProjectDiscovery Nuclei v3 templates and SigmaHQ detection rules."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [
+  { name = "guozhongk" }
+]
+dependencies = [
+  "PyYAML>=6.0",
+]
+keywords = ["nuclei", "sigma", "detection-engineering", "threat-hunting", "ai-security", "mitre-attack", "secops"]
+
+[project.urls]
+Homepage = "https://github.com/guozhongk/secrule-forge"
+Repository = "https://github.com/guozhongk/secrule-forge"
+Issues = "https://github.com/guozhongk/secrule-forge/issues"
+
+[project.scripts]
+secrule-forge = "secrule_forge.cli:main"
